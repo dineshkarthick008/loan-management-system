@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Loan Analysis Result</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #eef2f7;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            width: 500px;
+            background: white;
+            padding: 35px;
+            border-radius: 12px;
+            box-shadow: 0 15px 25px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 25px;
+            color: #2c3e50;
+        }
+
+        .section {
+            margin-bottom: 20px;
+        }
+
+        .label {
+            font-weight: bold;
+            color: #555;
+        }
+
+        .value {
+            font-size: 18px;
+            margin-top: 5px;
+        }
+
+        .highlight {
+            background: #f4f8ff;
+            padding: 12px;
+            border-radius: 8px;
+            margin-top: 5px;
+            font-size: 18px;
+        }
+
+        .salary { color: #2980b9; }
+        .loan { color: #8e44ad; }
+        .profit { color: #27ae60; }
+
+        .buttons {
+            text-align: center;
+            margin-top: 25px;
+        }
+
+        .btn {
+            padding: 10px 18px;
+            margin: 5px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 14px;
+            color: white;
+        }
+
+        .btn-primary { background: #2c3e50; }
+        .btn-secondary { background: #34495e; }
+
+        .btn:hover {
+            opacity: 0.9;
+        }
+
+        .ocr-box {
+            margin-top: 25px;
+            padding: 12px;
+            background: #f9f9f9;
+            border-radius: 8px;
+            font-size: 13px;
+            max-height: 120px;
+            overflow-y: auto;
+            color: #666;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Loan Analysis Result</h2>
+
+    <div class="section">
+        <div class="label">Customer Name</div>
+        <div class="highlight">{{ name }}</div>
+    </div>
+
+    <div class="section">
+        <div class="label">Detected Salary</div>
+        <div class="highlight salary">₹ {{ salary }}</div>
+    </div>
+
+    <div class="section">
+        <div class="label">Eligible Loan (2x Salary)</div>
+        <div class="highlight loan">₹ {{ loan }}</div>
+    </div>
+
+    <div class="section">
+        <div class="label">Interest Rate</div>
+        <div class="highlight">{{ interest }}%</div>
+    </div>
+
+    <div class="section">
+        <div class="label">Estimated Profit</div>
+        <div class="highlight profit">₹ {{ profit }}</div>
+    </div>
+
+    <div class="buttons">
+        <a href="/"><button class="btn btn-primary">New Loan</button></a>
+        <a href="/login"><button class="btn btn-secondary">Dashboard</button></a>
+    </div>
+
+    <div class="ocr-box">
+        <b>Extracted OCR Text:</b><br>
+        {{ text }}
+    </div>
+
+</div>
+
+</body>
+</html>
