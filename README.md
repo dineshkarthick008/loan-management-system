@@ -69,3 +69,31 @@ The system reduces manual verification effort and improves processing efficiency
 ---
 
 ## 📂 Project Structure
+loan-management-system/
+│── app.py
+│── models.py
+│── ocr.py
+│── templates/
+│── uploads/
+│── instance/
+│── requirements.txt
+│── README.md
+
+---
+
+## ⚙️ Installation & Setup
+
+### 1️⃣ Clone Repository
+
+```bash
+git clone https://github.com/dineshkarthick008/loan-management-system.git
+cd loan-management-system
+2️⃣ Create Virtual Environment
+python -m venv venv
+3️⃣ Activate Virtual Environment
+venv\Scripts\activate
+4️⃣ Install Dependencies
+pip install -r requirements.txt
+5️⃣ Run Application
+python app.py
+http://127.0.0.1:5000/
